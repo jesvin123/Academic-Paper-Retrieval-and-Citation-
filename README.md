@@ -14,13 +14,13 @@ recommendations, and generating citations.
 ## Project structure
 
 ```text
-api.py                         Flask API entry point
-src/App.js                     React user interface
-src/App.css                    Frontend styles
-data/raw/                     Raw paper collection files
-data/processed/               Paper metadata and embeddings
-data/faiss_index/             FAISS similarity index
-test_api.py                    Small API smoke test
+api.py                  Flask API entry point
+src/App.js              React user interface
+src/App.css             Frontend styles
+data/raw/               Raw paper collection files
+data/processed/         Paper metadata and embeddings
+data/faiss_index/       FAISS similarity index
+test_api.py             Small API smoke test
 ```
 
 ## Prerequisites
